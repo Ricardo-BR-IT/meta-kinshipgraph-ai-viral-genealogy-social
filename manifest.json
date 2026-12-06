@@ -1,0 +1,29 @@
+{
+  "slug": "meta-kinshipgraph-ai-viral-genealogy-social",
+  "name": "KinshipGraph AI: Viral Genealogy & Social Affinity Engine",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Social Viral Growth & Affinity Analytics",
+  "pitch_summary": "Leverages Meta Graph API to map kinship probability and social affinity scores, driving viral engagement through 'VIP Gold' badge gamification and CronoCoins PIX-based micro-transactions for profile unlocks. Increases user retention by 40% by bridging Facebook social graph data with WhatsApp-based affinity notifications.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "calculate_kinship_probability",
+    "trigger_affinity_notification",
+    "process_vip_badge_purchase"
+  ],
+  "sample_payload": {
+    "user_id": "fb_1029384756",
+    "target_friend_id": "fb_9876543210",
+    "affinity_threshold": 0.85,
+    "crono_coins_amount": 500,
+    "badge_type": "VIP_GOLD_LEGACY",
+    "currency": "BRL",
+    "enable_whatsapp_alert": true
+  },
+  "scopes": [
+    "public_profile",
+    "instagram_manage_comments",
+    "whatsapp_business_management",
+    "pages_read_engagement"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe7sNgMF8Ged4w6g39N02Q"
+}
